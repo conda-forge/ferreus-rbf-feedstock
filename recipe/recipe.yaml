@@ -105,4 +105,5 @@ about:
 
 extra:
   recipe-maintainers:
+    - graphic-goose
     - conda-forge/geoh5py
