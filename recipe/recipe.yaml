@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ferreus-rbf
-  version: "0.3.0"
+  version: "0.4"
   # Upstream tags releases as vMAJOR.MINOR (0.3.0 is tagged v0.3) and does not
   # publish an sdist to PyPI, so the GitHub tag archive is the source.
   tag: v0.3

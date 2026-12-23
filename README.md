@@ -223,4 +223,5 @@ Feedstock Maintainers
 =====================
 
 * [@conda-forge/geoh5py](https://github.com/orgs/conda-forge/teams/geoh5py/)
+* [@graphic-goose](https://github.com/graphic-goose/)
 
